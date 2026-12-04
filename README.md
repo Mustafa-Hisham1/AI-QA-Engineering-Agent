@@ -159,4 +159,4 @@ npm run typecheck                    # tsc --noEmit, strict
 | A workflow's exact rules | `.claude/skills/<name>/SKILL.md` |
 | The Bug publisher's input schema | `docs/bug-input.schema.md` |
 
-The repository is private.
+The repository is public.

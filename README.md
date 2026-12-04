@@ -1,3 +1,5 @@
+© 2026 Mustafa Hisham Elbatal. All rights reserved. Shared for viewing only, no license is granted to use, copy, or modify this code.
+
 # AI QA Engineering Agent
 
 An AI-assisted QA lifecycle built around **Azure DevOps User Stories**, run inside
